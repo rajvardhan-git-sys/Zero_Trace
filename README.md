@@ -1,4 +1,4 @@
-# 🚀 zeroTrace AI - Privacy-First AI Assistants
+# 🚀 zeroTrace AI - Privacy-First AI Assistant
 
 <div align="center">
 
